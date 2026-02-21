@@ -17,11 +17,11 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 <!-- Add your introduction below this line -->
 
 ### [Your Name Here]
-- **GitHub Username:** @yourusername
-- **Location:** 
-- **Background:** 
-- **Learning Goals:** 
-- **Fun Fact:** 
-- **Date Added:** 
+- **GitHub Username:** @viraj
+- **Location:** Kandy,Sri lanka
+- **Background:** Software Engineering Student Lerning Fullstack Development 
+- **Learning Goals:** Master Git workflows and collaborative development
+- **Fun Fact:** Your brain is constantly eating itself
+- **Date Added:** Feburay 22,2025
 
 
